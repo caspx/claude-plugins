@@ -1,0 +1,17 @@
+{
+  "name": "claude-env-maintainer",
+  "version": "1.0.0",
+  "description": "Environment health auditing, CLAUDE.md quality analysis, best-practice enforcement, and guided maintenance for Claude Code setups",
+  "author": {
+    "name": "Omri C"
+  },
+  "license": "MIT",
+  "keywords": [
+    "environment",
+    "audit",
+    "claude-md",
+    "best-practices",
+    "maintenance",
+    "health-check"
+  ]
+}
