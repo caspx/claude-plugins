@@ -1,0 +1,14 @@
+{
+  "name": "my-claude-plugins",
+  "owner": {
+    "name": "Omri C"
+  },
+  "description": "A personal marketplace of Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "prompt-optimizer",
+      "source": "./plugins/prompt-optimizer",
+      "description": "Offers to optimize a long prompt before you send it: Sonnet rewrites it against your /optimize-prompt rubric and shows the change as a diff you accept, reject or undo"
+    }
+  ]
+}

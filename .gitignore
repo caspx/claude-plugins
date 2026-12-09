@@ -1,0 +1,3 @@
+.DS_Store
+# Engine-generated types a mod gets once loaded (per machine, built from its MCP servers)
+plugins/*/.claude-plugin/types/
